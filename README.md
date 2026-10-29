@@ -1,39 +1,24 @@
 # Phoebe Wang — Portfolio
 
-**Live site → [phoebe-yw.github.io/web](https://phoebe-yw.github.io/web/)**
+**Live site: [phoebe-yw.github.io/web](https://phoebe-yw.github.io/web/)**
 
-A personal portfolio built to look like a kraft paper file folder. Click a tab on the right edge to open that section; click it again (or the top notch) to close the folder.
+Personal portfolio of Phoebe Wang, a Computer Science student at The University of Texas at Austin with experience in product management, robot learning research, and AI.
 
-Built with Vite + vanilla JavaScript, animated with GSAP.
+The site is designed as an interactive kraft-paper file folder. Each section is a tab along the right edge; selecting a tab opens the folder to that page, and selecting it again (or the top notch) closes it.
 
----
+## Features
 
-## About the project
+- **Six sections:** about, experience, projects, skills, résumé (inline preview and PDF download), and contact
+- **Light and dark themes:** a warm kraft palette and a dark espresso palette, built on CSS custom properties and remembered between visits
+- **Animation:** folder open/close and page transitions powered by GSAP
+- **Responsive and accessible:** adapted layout for mobile, full keyboard navigation, and visible focus states
 
-I wanted a portfolio that felt tactile! The whole site is a single interactive file folder: closed by default, with seven tabbed sections that open like pages inside a manila folder.
+## Built with
 
-**Sections:** about · experience · projects · skills · résumé · contact · journal
+[Vite](https://vitejs.dev/) · Vanilla JavaScript, HTML, CSS · [GSAP](https://gsap.com/) · GitHub Pages and GitHub Actions
 
-**Two themes:** a warm kraft "manila afternoon" (default) and a dark "espresso cabinet" - toggle with the button in the bottom-right corner.
+## Contact
 
----
-
-## Editing content
-
-| What | Where |
-|---|---|
-| About, Experience, Projects, Skills, Contact | `src/sections/<name>.js` |
-| Journal posts | Add a `.md` file to `src/posts/` |
-| Résumé PDF | Replace `public/resume.pdf` |
-
-**Journal post format:**
-```markdown
----
-title: post title
-date: 2026-06-01
----
-
-Content here. Markdown supported.
-```
-
----
+- Email: [phoebe.w@utexas.edu](mailto:phoebe.w@utexas.edu)
+- LinkedIn: [linkedin.com/in/phoebe-yw](https://www.linkedin.com/in/phoebe-yw)
+- GitHub: [github.com/phoebe-yw](https://github.com/phoebe-yw)

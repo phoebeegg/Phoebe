@@ -1,11 +1,11 @@
 const groups = [
   {
     label: 'languages',
-    items: ['Python', 'Java', 'C', 'C++', 'JavaScript', 'ARM64 (AArch64)', 'HTML / CSS'],
+    items: ['Python', 'Java', 'C', 'C++', 'JavaScript', 'TypeScript', 'ARM64 (AArch64)', 'HTML / CSS'],
   },
   {
     label: 'tools & frameworks',
-    items: ['PyTorch', 'ROS2', 'React Native', 'Flask', 'Node.js', 'Expo', 'OpenCV', 'YOLO', 'DINOv2', 'BERT', 'BERTopic', 'Matplotlib', 'MongoDB', 'Tableau', 'Jira', 'Arduino', 'Kortex API', 'watsonx Orchestrate'],
+    items: ['PyTorch', 'ROS2', 'React', 'React Native', 'Flask', 'Node.js', 'Express', 'Expo', 'Firebase', 'Firestore', 'Gemini API', 'Chrome Extensions', 'OpenCV', 'YOLO', 'DINOv2', 'BERT', 'BERTopic', 'Matplotlib', 'MongoDB', 'Tableau', 'Jira', 'Arduino', 'Kortex API', 'watsonx Orchestrate'],
   },
   {
     label: 'developer tools',

@@ -2,12 +2,12 @@ const entries = [
   {
     org: 'IBM — Guardium Data Protection',
     role: 'product manager intern',
-    date: 'june 2026 – present',
+    date: 'june – aug 2026',
     location: 'Lowell, MA',
     bullets: [
       'Led development of a release-quality intelligence platform analyzing 1.4k customer escalations across Guardium 12.x releases in Jira, enabling Product, Support, and Engineering teams to identify quality risks and replace manual reporting workflows with real-time analytics — integrating an AI-powered 5-Whys root analysis workflow via watsonx Orchestrate.',
       'Built a Voice-of-Customer analytics solution consolidating customer briefings, RFEs, release notes, and field feedback into a centralized decision-support tool that surfaced recurring pain points and roadmap opportunities.',
-      'Created a Guardium infrastructure-sizing platform that translated customer deployment requirements into architecture recommendations (storage, Kafka clusters, collectors, edge gateways, retention systems), reducing manual pre-sales planning effort for technical sellers and solution architects.',
+      'Created a Guardium infrastructure-sizing platform that translated customer deployment requirements into architecture recommendations (storage, Kubernetes, Kafka clusters, collectors, edge gateways, retention systems), reducing manual pre-sales planning effort for technical sellers and solution architects.',
     ],
   },
   {
@@ -42,7 +42,7 @@ const leadership = [
     date: 'may 2026 – present',
     location: 'Austin, TX',
     bullets: [
-      'Manage digital marketing and event outreach across Instagram, Discord, and the weekly newsletter to drive UTCS community engagement.',
+      'Manage digital marketing & event outreach across Instagram, Discord, and website to drive UTCS community engagement.',
     ],
     links: [
       { label: 'website', href: 'https://www.texasacm.org/' },
@@ -55,7 +55,7 @@ const leadership = [
     date: 'may – jun 2026',
     location: 'Austin, TX',
     bullets: [
-      'Mentor high school students in a residential UTCS outreach program promoting women\'s participation in computer science.',
+      'Mentored high school students in a residential UTCS outreach program promoting women\'s participation in computer science.',
     ],
   },
   {
@@ -65,7 +65,7 @@ const leadership = [
     location: 'Remote',
     bullets: [
       'Selected as 1 of 25 students nationwide for a highly competitive cybersecurity program; appointed as 1 of 5 team leaders.',
-      'Studied networking, system administration, malware analysis, and digital forensics using Kali Linux, VirusTotal, BeEF, WireShark, and CyberChef.',
+      'Studied networking, system administration, malware analysis, digital forensics using Kali Linux, VirusTotal, BeEF, WireShark, CyberChef.',
       'Completed capstone project investigating criminal activity via open-source intelligence gathering.',
     ],
     link: { label: 'view capstone presentation', href: 'https://docs.google.com/presentation/d/1O_C_-pTP3NCdfOiA0KT6CQOW6Z4mvMC-/edit?usp=sharing&ouid=110891598124547959569&rtpof=true&sd=true' },

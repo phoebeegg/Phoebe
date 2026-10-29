@@ -6,7 +6,7 @@ export default function about() {
         <div class="avatar" aria-label="Phoebe Wang initials">PW</div>
         <div>
           <h1 class="about-name">Phoebe Wang</h1>
-          <p class="about-role">cs student &middot; pm intern @ ibm &middot; robotics researcher</p>
+          <p class="about-role">cs student &middot; prev. pm intern @ ibm &middot; hacktx winner</p>
         </div>
       </div>
 
@@ -14,8 +14,11 @@ export default function about() {
         Hi! I'm a Computer Science student at UT Austin, passionate about building
         things where technology meets people. I interned at IBM as a Product Manager on the Guardium
         Data Protection team, previously researched robot learning at UT's RobIn lab, and serve as
-        Texas ACM's Marketing Junior Officer. I'm seeking opportunities to deepen my experiences in product management, software
-        engineering, and AI. Feel free to reach out, I'd love to connect!
+        Texas ACM's Marketing Junior Officer. Most recently, my team secured a win at HackTX 2026, 
+        the University of Texas at Austin's largest hackathon! I'm seeking opportunities to deepen 
+        my experience in product management, software engineering, and artificial intelligence. 
+        I look forward to contributing to projects that challenge me, expand my technical abilities, 
+        and create meaningful change. Feel free to reach out, I'd love to connect!
       </p>
 
       <div class="chips" style="margin-top: 14px;">
@@ -31,16 +34,18 @@ export default function about() {
         <p class="entry-role">b.s. computer science &middot; graduating may 2028</p>
         <p class="body-text text-muted" style="margin-top: 6px; font-size: 0.70rem;">
           data structures &amp; algorithms &middot; computer org &amp; architecture &middot; operating systems &middot;
-          probability &amp; statistics &middot; linear algebra
+          discrete math &middot; probability &amp; statistics &middot; linear algebra
         </p>
       </div>
 
       <div style="margin-top: 18px; border-top: 1px solid var(--divider); padding-top: 14px;">
         <p class="skills-group-label" style="margin-bottom: 8px;">honors &amp; awards</p>
         <ul class="entry-bullets">
+          <li>Best Novice Hack, HackTX — out of 238 submissions; prize: Meta Ray-Ban Wayfarer Gen 2 (oct 2026)</li>
+          <li>UTCS Endowed Scholarship — $5,000 departmental scholarship (2026)</li>
           <li>UT for Me: Dell Scholar — full-tuition scholarship recipient</li>
-          <li>NCWIT Aspirations in Computing — Houston Affiliate Winner</li>
-          <li>Pinterest Engage Program — selected mentee, paired with Pinterest AI Platform engineer</li>
+          <li>Pinterest Engage Program — selected mentee, paired with Pinterest AI Platform engineer (apr – jul 2026)</li>
+          <li>NCWIT Aspirations in Computing — Houston Affiliate Winner (2024 – 2025)</li>
         </ul>
       </div>
 

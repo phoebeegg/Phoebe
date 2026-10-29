@@ -23,6 +23,10 @@
   --bg:           #EDE6D6;   /* bone parchment, the desk surface */
   --kraft:        #C5A97A;   /* warm kraft / manila cardstock */
   --kraft-edge:   #A8895C;   /* darker strip showing folder thickness */
+  --notch-top:    #A8895C;   /* folder notch gradient (top → bottom) */
+  --notch-bot:    #C5A97A;
+  --notch-hover-top: #B09272;
+  --notch-hover-bot: #D0BA96;
   --tab-off:      #C8B891;   /* unselected tab */
   --tab-on:       #D4C4A6;   /* active tab — lighter, pulls forward */
   --page:         #F5EFE0;   /* cream interior page */
@@ -47,6 +51,10 @@
   --bg:           #181613;
   --kraft:        #2D2520;
   --kraft-edge:   #1A1310;
+  --notch-top:    #5A4D44;   /* lighter than the bg so the notch stays visible */
+  --notch-bot:    #3A302A;
+  --notch-hover-top: #6E6056;
+  --notch-hover-bot: #4A3F38;
   --tab-off:      #3E3530;
   --tab-on:       #574D46;
   --page:         #29231F;
@@ -133,7 +141,7 @@ a {
   transform: translateX(-50%);
   width: 108px;
   height: 22px;
-  background: linear-gradient(to bottom, var(--kraft-edge) 0%, var(--kraft) 100%);
+  background: linear-gradient(to bottom, var(--notch-top) 0%, var(--notch-bot) 100%);
   clip-path: polygon(12% 0%, 88% 0%, 100% 100%, 0% 100%);
   /* Same gradient structure in both states lets CSS interpolate smoothly */
   transition: background 0.55s ease;
@@ -142,7 +150,7 @@ a {
 
 .folder__notch:hover {
   /* Slightly lighter gradient — same format so the transition doesn't snap */
-  background: linear-gradient(to bottom, #B09272 0%, #D0BA96 100%);
+  background: linear-gradient(to bottom, var(--notch-hover-top) 0%, var(--notch-hover-bot) 100%);
 }
 
 .folder__notch:focus-visible {

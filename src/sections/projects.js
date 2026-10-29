@@ -1,5 +1,16 @@
 const projects = [
   {
+    name: 'Once Upon a Focus',
+    context: 'Winner, Best Novice Hack @ HackTX &middot; oct 2026',
+    bullets: [
+      'Won Best Novice Hack (out of 238 submissions and 900+ hackers across 62 universities) by building a TypeScript/React Chrome extension in under 24 hours that delivers focus, AI tutoring, and social breaks via a Shadow DOM-isolated AI study buddy.',
+      'Eliminated AI tutor timeouts and reduced model quota usage by designing an 8-model Gemini fallback cascade with 12s timeout caps, automatic rate-limit cool-downs, and smart tiered routing that offloads background tasks to cost-efficient models.',
+      'Drove social accountability across 6 real-time multiplayer features (study rooms, friend nudges, mini-games) by pairing instant login via Firebase Anonymous Auth with Firestore listeners to sync game states and sessions across open tabs and devices.',
+    ],
+    tech: ['TypeScript', 'React', 'Chrome Extensions', 'Shadow DOM', 'Gemini API', 'Firebase', 'Firestore'],
+    link: { label: 'view devpost', href: 'https://devpost.com/software/once-upon-a-focus' },
+  },
+  {
     name: 'ReadEasy',
     context: 'SASE Roots Competition &middot; apr 2026',
     bullets: [
@@ -14,11 +25,10 @@ const projects = [
     name: 'Proxi',
     context: 'Texas Convergent &middot; sept – dec 2025',
     bullets: [
-      'Spearheaded IoT smart glasses ecosystem to reduce digital eye strain, achieving sub-second alerts and a >95% payload reduction by running local YOLO object detection on a Raspberry Pi and transmitting metadata via MQTT.',
-      'Architected a multi-tier data pipeline (Flask, Node.js, MongoDB) to process screen-time sessions, launching a cross-platform React Native app that delivered real-time usage analytics and historical health trends.',
-      'Directed product security strategy, achieving zero critical vulnerabilities by conducting network penetration testing (Kali Linux, Wireshark) and applying OSINT capstone research on wearable threat vectors.',
+      'Engineered a privacy-first IoT screen-time tracker that alerts users if screen time limits are exceeded or they sit too close to screens, achieving a >95% payload reduction by running YOLO object detection locally on a Raspberry Pi so 0 camera frames leave the device.',
+      'Developed a cross-platform mobile app (React Native, TypeScript) allowing users to set custom time limits and view real-time usage analytics across 4 device types (laptop, TV, tablet, phone), powered by a secure 18-endpoint REST API (Node/Express, MongoDB).',
     ],
-    tech: ['Raspberry Pi', 'Python', 'YOLO', 'MQTT', 'Flask', 'Node.js', 'React Native', 'MongoDB', 'Kali Linux'],
+    tech: ['Raspberry Pi', 'Python', 'YOLO', 'MQTT', 'Flask', 'Node.js', 'Express', 'React Native', 'TypeScript', 'MongoDB'],
     link: { label: 'view presentation', href: 'https://canva.link/z5te5a0rid06tu3' },
   },
   {
@@ -38,6 +48,7 @@ const projects = [
       'Built an automated attendance tracking system using facial recognition with OpenCV and Dlib for accurate facial landmark detection and embeddings.',
     ],
     tech: ['Python', 'OpenCV', 'Dlib'],
+    link: { label: 'view presentation', href: 'https://canva.link/suvn4isy4obbdim' },
   },
 ]
 

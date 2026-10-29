@@ -6,16 +6,22 @@ steps, set up git from the start, and check with me before any big decision.
 
 ## About me (site owner)
 
-- Phoebe Wang — Computer Science student at UT Austin, graduating May 2028.
-- Current: Product Manager Intern at IBM – Guardium Data Protection (June 2026 – present, Lowell MA).
+- Phoebe Wang — Computer Science student at UT Austin (Aug 2025 – May 2028),
+  Dell Scholar (full-tuition scholarship recipient).
+- Former: Product Manager Intern at IBM – Guardium Data Protection (June – Aug 2026, Lowell MA).
 - Former: Undergraduate Researcher & Summer Fellow in UT's RobIn (Robot Interactive Intelligence Lab) under Dr. Junhong Xu (Jan – May 2026).
 - Former: AI Strategist, Dell Technologies' Excel With Dell program (Feb – Apr 2026).
 - Marketing Junior Officer for Texas ACM (May 2026 – present).
-- Pinterest Engage participant (selected mentee, paired with Pinterest AI Platform engineer).
+- Former: Resident Assistant, UTCS Academy for Women (May – June 2026).
+- Recent: won Best Novice Hack at HackTX (Oct 2026) with "Once Upon a Focus", an
+  AI study-buddy Chrome extension.
+- Honors: UTCS Endowed Scholarship ($5,000, 2026); Pinterest Engage selected mentee,
+  paired with a Pinterest AI Platform engineer (Apr – Jul 2026); NCWIT Aspirations
+  in Computing Affiliate Winner (2024 – 2025).
 - I also do short-form content creation and enjoy journaling.
-- The résumé PDF (last updated Aug 2026) is the source of truth for my
-  experience, projects, skills, and education. Do NOT invent anything — ask me if
-  something is unclear or missing.
+- The résumé PDF at `public/resume.pdf` (last updated Oct 2026) is the source of
+  truth for my experience, projects, skills, and education. Do NOT invent
+  anything — ask me if something is unclear or missing.
 
 ## What we're building
 
@@ -104,7 +110,7 @@ Pull all real content from the résumé and LinkedIn export in `./reference/`.
 ## Reference files
 
 In `./reference/`:
-- Résumé (PDF) — source of truth for experience, projects, and skills.
+- Résumé (PDF) — older copy; the current résumé is `public/resume.pdf` (Oct 2026).
 - LinkedIn export (PDF) — additional background.
 - Kraft folder photo — the look the folder should match.
 
